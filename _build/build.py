@@ -49,7 +49,7 @@ TG = 'https://t.me/kulturaba'
 GSC_META = '<meta name="google-site-verification" content="7s5pBvu950L4dqgWdP1ySm9-_SQzntV4EEBasq_62UQ">'  # Search Console, KULTURA Google account
 # Google Ads tag (account 430-265-1211) + conversion «Clic en WhatsApp (sitio)» on clicks to WhatsApp links.
 GADS_ID = 'AW-18285417218'
-GADS_WA_LABEL = ''   # conversion label from Google Ads (send_to = GADS_ID/label); empty = tag only, no conversion event
+GADS_WA_LABEL = 'ST_CCL3qsLwdEIKmlY9E'   # conversion «Clic en WhatsApp (sitio)», ctId 7911257405 (set 28.11.2026)
 # The gtag.js library is fetched after the page has loaded, so it does not compete with styles and the main photo
 # (events are queued in dataLayer from the first moment, nothing is lost).
 GTAG_LOAD = ("(function(){function l(){var s=document.createElement('script');s.async=true;"
