@@ -466,7 +466,7 @@ def promo_card(s, lang):
     row = PROMO_SVC[s['id']]
     line = ''
     if row:
-        full = R[row][1]; off = round(full * 0.85)
+        full = R[row][1]; off = full * 85 // 100   # rounded down, same as the home page
         line = f'<p class="cap pl"><span>{e(L(R[row][0], lang))}</span><span class="pr"><b>{e(fmt(off, lang))}</b><s>{e(fmt(full, lang))}</s></span></p>'
     msg = t('wa_promo', lang) + ': ' + L(s['name'], lang)
     return f'''<div class="sp-promo on-paper" data-until="{PROMO_UNTIL}">
@@ -746,7 +746,7 @@ def build_misc():
           f'- Instagram: {IG}',
           f'- Facebook: {FB}',
           f'- Telegram: {TG}',
-          '- Team: Roman (co-founder, head colourist), Valeria and Tatiana (manicure and pedicure), Sofía (lash extensions, 4 years’ experience, trains beginners), Nikolai (brow architecture, brow and lash lamination)',
+          '- Team: Roman (co-founder, head colourist), Valeria and Tatiana (manicure and pedicure), Sofía (esthetician: lash extensions, 4 years’ experience, brow architecture, tint and lamination, lash lamination, trains beginners), Nikolai (brow architecture, brow and lash lamination)',
           '- Prices in Argentine pesos from the studio booking system, November 2026',
           '- Nail offer until 15 December 2026: 15% off the first nail visit (manicure, pedicure, four-hand manicure and pedicure) plus another 15% back in points for the next visit. Booking by WhatsApp.',
           '', '## Everything in one place', '',
