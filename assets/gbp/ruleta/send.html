@@ -1,0 +1,16 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>send</title></head>
+<body>
+<script>
+(async () => {
+  const target = 'https://adsmanager.facebook.com';
+  const files = (new URLSearchParams(location.search).get('f') || '').split(',').filter(Boolean);
+  for (const name of files) {
+    if (!/^[A-Za-z0-9._-]+\.mp4$/.test(name)) continue;
+    const buf = await (await fetch('./' + name)).arrayBuffer();
+    window.parent.postMessage({ kv: true, name, buf }, target, [buf]);
+  }
+  window.parent.postMessage({ kv: true, done: true }, target);
+})();
+</script>
+</body></html>
