@@ -25,7 +25,7 @@ ARTICLES_B5 = [
           'en': 'Hair salon in Microcentro, Buenos Aires: women’s cut ARS 73,000, men’s ARS 48,000, colour, AirTouch and blow-dry. Monday to Saturday, 10 to 20.'},
  'b': {
   'es': [
-   ('p', 'KULTURA es un salón de belleza ruso en pleno Microcentro de Buenos Aires: Tte. Gral. Juan D. Perón 683. Si trabajás o hacés trámites por la zona, podés resolver el corte, el color o el peinado sin cruzar la ciudad.'),
+   ('p', 'KULTURA es un salón de belleza en pleno Microcentro de Buenos Aires: Tte. Gral. Juan D. Perón 683. Si trabajás o hacés trámites por la zona, podés resolver el corte, el color o el peinado sin cruzar la ciudad.'),
    ('h', 'Qué hacemos en cabello'),
    ('ul', [('Corte de mujer y de hombre.', 'Corte de mujer $73.000, de hombre $48.000 y flequillo $24.500. Corte y tratamiento, $114.000.'),
            ('Color uniforme, raíz y tonalización.', 'Color uniforme o tonalización de $128.000 a $224.000; color de raíz, $114.000.'),
@@ -69,7 +69,7 @@ ARTICLES_B5 = [
             ('Можно прийти без записи?', 'Нет, только по записи, с понедельника по субботу с 10 до 20.')]),
   ],
   'en': [
-   ('p', 'KULTURA is a Russian beauty studio right in Microcentro, Buenos Aires: Tte. Gral. Juan D. Perón 683. If you work or run errands in the area, you can have a cut, colour or blow-dry done without crossing the city.'),
+   ('p', 'KULTURA is a beauty studio right in Microcentro, Buenos Aires: Tte. Gral. Juan D. Perón 683. If you work or run errands in the area, you can have a cut, colour or blow-dry done without crossing the city.'),
    ('h', 'What we do for hair'),
    ('ul', [('Women’s and men’s cuts.', 'Women’s cut ARS 73,000, men’s cut ARS 48,000, fringe trim ARS 24,500. Cut and treatment, ARS 114,000.'),
            ('Single-tone colour, roots and toning.', 'Single-tone colour or toning from ARS 128,000 to ARS 224,000; root colour, ARS 114,000.'),

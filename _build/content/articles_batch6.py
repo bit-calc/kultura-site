@@ -33,7 +33,7 @@ ARTICLES_B6 = [
           'en': 'Hair, Russian manicure, pedicure, lashes and brows in one place: Perón 683, Microcentro, Buenos Aires. Plan a beauty day and we line up the appointments.'},
  'b': {
   'es': [
-   ('p', 'KULTURA es un salón de belleza ruso en Microcentro, Buenos Aires, donde el pelo, las uñas, las pestañas y las cejas se hacen en la misma dirección: Tte. Gral. Juan D. Perón 683. No hace falta repartir la semana entre la peluquería, el salón de uñas y el estudio de pestañas: elegís un día, venís una vez y te vas con todo hecho.'),
+   ('p', 'KULTURA es un salón de belleza en Microcentro, Buenos Aires, donde el pelo, las uñas, las pestañas y las cejas se hacen en la misma dirección: Tte. Gral. Juan D. Perón 683. No hace falta repartir la semana entre la peluquería, el salón de uñas y el estudio de pestañas: elegís un día, venís una vez y te vas con todo hecho.'),
    ('h', 'Qué podés hacerte en una sola visita'),
    ('sv', [('airtouch', 'AirTouch, balayage y mechas.', 'De $180.000 a $455.000; la sesión lleva hasta seis horas.'),
            ('blond', 'Rubio total.', 'De $228.000 a $568.000; unas cinco horas.'),
@@ -105,7 +105,7 @@ ARTICLES_B6 = [
             ('Можно прийти без записи?', 'Нет, только по записи, с понедельника по субботу с 10 до 20.')]),
   ],
   'en': [
-   ('p', 'KULTURA is a Russian beauty salon in Microcentro, Buenos Aires, where hair, nails, lashes and brows are done at one address: Tte. Gral. Juan D. Perón 683. There is no need to spread your week across a hairdresser, a nail salon and a lash studio: pick a day, come once and leave with everything done.'),
+   ('p', 'KULTURA is a beauty salon in Microcentro, Buenos Aires, where hair, nails, lashes and brows are done at one address: Tte. Gral. Juan D. Perón 683. There is no need to spread your week across a hairdresser, a nail salon and a lash studio: pick a day, come once and leave with everything done.'),
    ('h', 'What you can have done in one visit'),
    ('sv', [('airtouch', 'AirTouch, balayage and highlights.', 'From ARS 180,000 to ARS 455,000; a session takes up to six hours.'),
            ('blond', 'Total blonde.', 'From ARS 228,000 to ARS 568,000; about five hours.'),

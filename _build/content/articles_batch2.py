@@ -212,7 +212,7 @@ ARTICLES_B2 = [
           'en': 'Russian manicure, SMART pedicure and four-hand manicure and pedicure in Microcentro: Tte. Gral. Juan D. Perón 683. Monday to Saturday, 10 to 20, by appointment.'},
  'b': {
   'es': [
-   ('p', 'KULTURA es un estudio de belleza ruso en pleno Microcentro de Buenos Aires: Tte. Gral. Juan D. Perón 683. Si trabajás o hacés trámites por la zona, podés resolver manos y pies sin cruzar la ciudad.'),
+   ('p', 'KULTURA es un estudio de belleza en pleno Microcentro de Buenos Aires: Tte. Gral. Juan D. Perón 683. Si trabajás o hacés trámites por la zona, podés resolver manos y pies sin cruzar la ciudad.'),
    ('h', 'Qué hacemos en uñas'),
    ('ul', [('Manicura rusa con refuerzo.', 'Con torno, la cutícula retirada por completo y el esmaltado pegado a la piel. Hasta dos horas y media, desde $76.950.'),
            ('Manicura sin esmaltado.', 'Una hora, desde $42.750.'),
@@ -252,7 +252,7 @@ ARTICLES_B2 = [
             ('Сколько длится маникюр?', 'От часа (без покрытия) до двух с половиной часов (русский маникюр с укреплением и покрытием).')]),
   ],
   'en': [
-   ('p', 'KULTURA is a Russian beauty studio right in Microcentro, Buenos Aires: Tte. Gral. Juan D. Perón 683. If you work or run errands in the area, you can have hands and feet done without crossing the city.'),
+   ('p', 'KULTURA is a beauty studio right in Microcentro, Buenos Aires: Tte. Gral. Juan D. Perón 683. If you work or run errands in the area, you can have hands and feet done without crossing the city.'),
    ('h', 'What we do for nails'),
    ('ul', [('Russian manicure with strengthening.', 'E-file work, the cuticle fully removed and polish right up to the skin. Up to two and a half hours, from ARS 76,950.'),
            ('Manicure, no polish.', 'One hour, from ARS 42,750.'),

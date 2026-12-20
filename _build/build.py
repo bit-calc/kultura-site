@@ -23,7 +23,7 @@ from articles_batch6 import ARTICLES_B6                   # noqa: E402
 DOMAIN = 'https://kulturaba.com'
 TODAY = '2026-11-14'
 # pages whose content changed later (key: Spanish URL of the page group) -> date for sitemap <lastmod>
-LASTMOD = {'/': '2026-11-25', '/blog/salon-ruso-buenos-aires/': '2026-11-25', '/servicios/airtouch/': '2026-11-20', '/servicios/manicura-rusa/': '2026-11-18', '/servicios/pedicura-rusa/': '2026-11-18', '/servicios/manicura-pedicura-cuatro-manos/': '2026-11-18',
+LASTMOD = {'/': '2026-11-25', '/servicios/airtouch/': '2026-11-20', '/servicios/manicura-rusa/': '2026-11-18', '/servicios/pedicura-rusa/': '2026-11-18', '/servicios/manicura-pedicura-cuatro-manos/': '2026-11-18',
            '/blog/': '2026-11-25', '/blog/manicura-rusa-precio-buenos-aires/': '2026-11-18', '/blog/manicura-rusa-o-semipermanente-diferencias/': '2026-11-18',
            '/blog/manicura-en-microcentro/': '2026-11-18', '/blog/como-retirar-semipermanente-sin-danar-la-una/': '2026-11-18',
            '/blog/diseno-de-unas-minimalismo-o-atrevido/': '2026-11-18',
@@ -35,6 +35,8 @@ LASTMOD = {'/': '2026-11-25', '/blog/salon-ruso-buenos-aires/': '2026-11-25', '/
 # 25.11: headings and titles tuned to real Search Console queries
 LASTMOD.update({k: '2026-11-25' for k in ('/blog/kapping-soft-gel-unas-esculpidas-diferencias/', '/blog/por-que-el-rubio-se-pone-amarillo/', '/blog/balayage-buenos-aires-precio/',
                                            '/servicios/cortes/', '/servicios/peinados/', '/servicios/rubio-total/', '/servicios/pedicura-rusa/', '/servicios/')})
+# 20.12: Spanish and English no longer call the studio a "Russian salon" (technique names stay); Russian pages unchanged
+LASTMOD.update({k: '2026-12-20' for k in ('/', '/blog/como-trabajamos-en-kultura/', '/blog/manicura-en-microcentro/', '/blog/peluqueria-en-microcentro/', '/blog/salon-de-belleza-integral-microcentro/')})
 LANGS = ['es', 'ru', 'en']
 PFX = {'es': '', 'ru': '/ru', 'en': '/en'}
 SEG = {'svc': {'es': 'servicios', 'ru': 'uslugi', 'en': 'services'},
@@ -137,12 +139,12 @@ X = {
  'idx_svc': ['Servicios', 'Услуги', 'Services'],
  'idx_blog': ['Journal', 'Журнал', 'Journal'],
  'idx_prod': ['Productos', 'Продукция', 'Products'],
- 'home_title': ['KULTURA · Salón de belleza ruso en Microcentro, Buenos Aires',
+ 'home_title': ['KULTURA · Salón de belleza en Microcentro, Buenos Aires',
                 'KULTURA — русский салон красоты в Буэнос-Айресе',
-                'KULTURA · Russian beauty salon in Microcentro, Buenos Aires'],
- 'home_desc': ['Salón de belleza ruso en Microcentro, Buenos Aires: AirTouch, cortes, manicura rusa, pedicura SMART, pestañas y cejas en un solo lugar. Partner de Schwarzkopf.',
+                'KULTURA · Beauty salon in Microcentro, Buenos Aires'],
+ 'home_desc': ['Salón de belleza en Microcentro, Buenos Aires: AirTouch, cortes, manicura rusa, pedicura SMART, pestañas y cejas en un solo lugar. Partner de Schwarzkopf.',
                'Русский салон красоты в Микроцентро, Буэнос-Айрес: AirTouch, стрижки, русский маникюр, SMART-педикюр, ресницы и брови в одном месте. Партнёр Schwarzkopf.',
-               'Russian beauty salon in Microcentro, Buenos Aires: AirTouch, cuts, Russian manicure, SMART pedicure, lashes and brows in one place. Schwarzkopf partner.'],
+               'Beauty salon in Microcentro, Buenos Aires: AirTouch, cuts, Russian manicure, SMART pedicure, lashes and brows in one place. Schwarzkopf partner.'],
  'blog_desc': ['Journal de KULTURA: técnicas de color, manicura rusa, pedicura SMART, pestañas y cejas, cuidado del pelo y respuestas a lo que más nos preguntan en el estudio.',
                'Журнал KULTURA: техники окрашивания, русский маникюр, SMART-педикюр, ресницы и брови, уход за волосами и ответы на частые вопросы клиентов студии.',
                'KULTURA Journal: colour techniques, Russian manicure, SMART pedicure, lashes and brows, hair care and answers to what we’re asked most in the studio.'],
@@ -196,13 +198,13 @@ for a in ARTS:
                          title={g: L(a['t'], g) + ' | KULTURA' for g in LANGS}, desc={g: ART_DESC.get(a['id'], {}).get(g) or L(a['l'], g) for g in LANGS}, new=False))
 for a in ARTICLES_B6 + ARTICLES_B5 + ARTICLES_B4 + ARTICLES_B3 + ARTICLES_B2 + ARTICLES_NEW:   # newest batch first in the Journal
     d = dict(a); d['new'] = True
-    if d['id'] == 'salon-ruso': d['svc'] = None
+    if d['id'] == 'como-trabajamos': d['svc'] = None
     ALL_ARTS.append(d)
 ART_BY_ID = {a['id']: a for a in ALL_ARTS}
 # (article id, llms.txt heading, what the full page adds)
 QA_GUIDES = [('airtouch-guia', 'Questions and answers: AirTouch and blonde in Buenos Aires', 'Full guide with general questions (what it is, differences, upkeep, how to choose)'),
              ('manicura-guia', 'Questions and answers: Russian manicure in Buenos Aires', 'Full guide with general questions (what it is, differences, whether it hurts, upkeep, how to choose)'),
-             ('salon-ruso', 'Questions and answers: Russian beauty salon in Buenos Aires', 'Full page about the studio and the Russian school of beauty'),
+             ('como-trabajamos', 'Questions and answers: how KULTURA works', 'Full page about the studio and how it works'),
              ('roman', 'Questions and answers: Roman, co-founder and head colourist', 'Full profile with techniques and prices'),
              ('todo-en-un-lugar', 'Questions and answers: hair, nails, lashes and brows in one place', 'Full page: what can be done in one visit, prices and how long each service takes')]
 def art_url(aid, lang): return f"{hub('blog', lang)}{ART_BY_ID[aid]['slug'][lang]}/"
@@ -736,7 +738,7 @@ def build_misc():
         p = '' if (not s['rows'] or s.get('consult') or not R[s['rows'][0]][1]) else f" — {t('from', lang)} {fmt(R[s['rows'][0]][1], lang)}"
         return f"- [{L(s['name'], lang)}]({abs_url(svc_url(s['id'], lang))}){p}"
     ll = ['# KULTURA Beauty Studio', '',
-          '> Russian beauty salon (salón de belleza ruso) in Microcentro, Buenos Aires, Argentina: hair colour (AirTouch, balayage, total blonde, contouring, toning, grey blending), haircuts, treatments, Russian e-file manicure, Russian SMART pedicure, four-hand manicure and pedicure, lash extensions, brow architecture, brow and lash lamination. Official Schwarzkopf Professional partner.', '',
+          '> Beauty salon (salón de belleza) in Microcentro, Buenos Aires, Argentina: hair colour (AirTouch, balayage, total blonde, contouring, toning, grey blending), haircuts, treatments, Russian e-file manicure, Russian SMART pedicure, four-hand manicure and pedicure, lash extensions, brow architecture, brow and lash lamination. Official Schwarzkopf Professional partner.', '',
           '## Key facts', '',
           '- Address: Tte. Gral. Juan D. Perón 683, Microcentro, C1038AAM Buenos Aires, Argentina',
           '- Hours: Monday to Saturday, 10:00–20:00; closed on Sunday',
